@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arvora</title>
+    <link rel="stylesheet" href="Styles/styles.css">
+</head>
+<body class="fade-in">
+
+    <!-- NAVBAR -->
+    <header class="floating-navbar" id="navbar">
+    <div class="nav-container">
+
+        <div class="logo">Arvora</div>
+
+        <nav class="nav-links">
+            <a href="index.html">home</a>
+            <a href="about.html">About</a>
+            <a href="service.html">Service</a>
+            <a href="blog.html">Blog</a>
+
+            <!-- DROPDOWN -->
+            <div class="dropdown">
+                <button class="dropbtn">
+                    Pages <span class="arrow">▼</span>
+                </button>
+
+                <div class="dropdown-content">
+                    <a href="#">Our Mission</a>
+                    <a href="#">Projects</a>
+                    <a href="#">Team</a>
+                    <a href="#">FAQ</a>
+                </div>
+            </div>
+
+            <a href="#">Contact</a>
+        </nav>
+
+        <a class="nav-btn" href="#">Book a meeting</a>
+
+    </div>
+</header>
+
+<script>
+/* NAVBAR TRANSPARENT → WHITE ON SCROLL */
+window.addEventListener("scroll", function () {
+    const nav = document.getElementById("navbar");
+    if (window.scrollY > 20) {
+        nav.classList.add("nav-solid");
+    } else {
+        nav.classList.remove("nav-solid");
+    }
+});
+</script>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <img src="images/og.jpg" class="hero-img" alt="background">
+
+        <div class="hero-content">
+
+            <h1 id="hero-content h1">Limitless clean renewable energy</h1>
+            <p id="hero-content p">Renewable and sustainable energy sources for a better & greener future.</p>
+            <br><br><br>
+
+            <button class="hero-btn">Get Started</button>
+
+        </div>
+    </section>
+
+</body>
+</html>
